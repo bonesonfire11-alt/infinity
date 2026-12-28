@@ -830,4 +830,127 @@ export const articles: Article[] = [
     },
   },
 
+  {
+    slug: "in-house-vs-outsourced-it-support",
+    title: "In-House vs Outsourced IT Support: The Real Cost for a Small Business",
+    excerpt: "The salary comparison is the easy part. The real decision is coverage, depth, continuity, accountability, and who carries the risk when your one IT person is sick, stumped, or gone.",
+    description: "In-house vs outsourced IT support for small businesses, with real 2026 salary, benefits, licensing, and managed-services numbers. Learn where each model wins, where it fails, and when hybrid support makes sense.",
+    keywords: [
+      "in-house vs outsourced IT support",
+      "outsourced IT support",
+      "in-house IT support cost",
+      "small business IT support",
+      "managed IT services vs hiring IT staff",
+      "should small business hire IT person"
+    ],
+    category: "IT Support",
+    date: "2026-12-28",
+    readTime: "10 min read",
+    image: "/images/resources/in-house-vs-outsourced-it-support.jpg",
+    sections: [
+      {
+        heading: "The Tuesday morning that forced the question",
+        paragraphs: [
+          "A fifteen-person insurance agency called me after a very ordinary disaster. Their shared mailbox stopped syncing at 8:15. By 9:00, two agents were using personal Gmail accounts 'just for today.' By 10:30, the owner was standing in the server closet holding a network cable and asking the office manager whether they should finally hire an IT person.",
+          "The outage lasted less than two hours. The argument over in-house vs outsourced IT support lasted weeks. One partner wanted a full-time employee because he wanted someone physically present and accountable. The other wanted outsourced IT support because she had already priced a salary and didn't love the number. Both were right about half the problem — and wrong about the half they hadn't measured.",
+          "In-house vs outsourced IT support isn't a contest between a person and a monthly invoice. It's a decision about coverage, depth, continuity, and risk. The cheapest option on paper can become the expensive option the first time someone is sick, stumped, poached, or quietly in over their head. I've seen both models work beautifully. I've also seen both become very expensive ways to feel safe."
+        ]
+      },
+      {
+        heading: "The true cost of hiring in-house IT support",
+        paragraphs: [
+          "The first mistake is comparing a salary with a managed-services bill and stopping there. The U.S. Bureau of Labor Statistics put median May 2025 pay at $61,860 for computer user support specialists, $99,130 for network and computer systems administrators, and $129,180 for information security analysts. Read those as three different jobs, because they are.",
+          "The $61,860 helpdesk person may be excellent at user support, workstations, printers, onboarding, and Microsoft 365 administration. They probably are not a senior network engineer, a security analyst, a cloud architect, and a backup specialist rolled into one. If you need the depth represented by the higher salaries, the market price rises fast.",
+          "Then comes the part every optimistic spreadsheet misses. BLS compensation data for private industry in December 2025 shows benefits representing about 29.9% of total employer compensation, with wages representing 70.1%. On that basis, a $61,860 salary implies total compensation around $88,000 before recruiting, equipment, training, certifications, management time, and turnover. Vacation coverage is still not solved. Neither is the 2 a.m. emergency.",
+          "For a ten-person business, one good generalist may cost more per year than comprehensive outsourced support for every employee — before you ask whether one generalist can cover the whole job. That isn't an argument against hiring. It's an argument against pretending salary is the whole cost."
+        ],
+      },
+      {
+        heading: "The true cost of outsourced IT support",
+        paragraphs: [
+          "Outsourced support has its own illusion: the low per-user number that isn't actually the whole engagement. In the current US and Canadian small-business market, fully managed support commonly lands around $100 to $250 per user per month, with lower prices usually meaning narrower scope and higher prices adding stronger security, compliance, backup, strategic planning, or round-the-clock response. Some providers use per-device pricing or monthly minimums instead.",
+          "At $150 per user, a twelve-person business is paying $1,800 per month, or $21,600 per year. Thirty users at the same rate cost $54,000 per year. That can look wonderfully efficient next to one loaded salary. But ask what is included before celebrating. Are workstations patched? Is email administration included? Are backups monitored or merely sold? Is onboarding a new employee part of the fee? Are onsite visits extra? Is project work billed separately? Does 'security' mean antivirus, or actual account hardening, monitoring, and response?",
+          "Software licensing sits outside both models more often than owners expect. Microsoft lists Microsoft 365 Business Standard at $14 per user per month on an annual subscription. Google's Business Standard edition is also $14 per user per month on an annual or fixed-term plan, or $16.80 on the flexible plan. Those licenses usually exist whether your support is internal or outsourced, so they shouldn't be credited to either side of the comparison unless a quote bundles them.",
+          "The honest criticism: outsourced IT can become distant, ticket-driven, and allergic to responsibility. Bad providers answer fast but solve slowly, close tickets before the user is actually fixed, and treat every useful improvement as a chargeable project. If you've been there, your skepticism is earned."
+        ]
+      },
+      {
+        heading: "Where in-house IT genuinely wins",
+        paragraphs: [
+          "Internal IT earns its keep when the environment is large or unusual enough to reward constant attention. Forty or fifty users, specialized software, multiple locations, compliance obligations, or frequent onsite equipment changes can keep a capable person meaningfully busy. Proximity matters there. Someone can walk over, see the problem, understand the business context, and fix the process rather than just the symptom.",
+          "That intimacy has real operational value. It can also become a trap when undocumented knowledge turns one employee into a single point of failure. I've watched businesses discover after a resignation that nobody else knew the domain registrar login, the firewall password, the backup encryption key, or why one server rebooted every Sunday. The employee wasn't malicious. The system was."
+        ]
+      },
+      {
+        heading: "Where outsourced IT genuinely wins",
+        paragraphs: [
+          "Outsourcing wins when you need more breadth than one hire can honestly provide. Modern small-business IT touches Windows, macOS, mobile devices, identity, email authentication, Wi-Fi, firewalls, cloud storage, line-of-business apps, printers, backups, phishing resistance, vendor coordination, and sometimes compliance evidence. Expecting one affordable person to be current and excellent across all of that is not a plan. It's wishful thinking with a job posting.",
+          "A competent provider also brings process. Monitoring alerts before users notice. Patching happens on cadence. Backup jobs are checked. Admin access is controlled. New employees receive a predictable setup instead of a laptop assembled from whatever was in the cabinet. Documentation is not a favor; it's part of the service. Those disciplines matter more than raw technical brilliance for most small offices.",
+          "Security is the clearest example. The controls described in our [small business cybersecurity basics](/resources/small-business-cybersecurity-basics) — MFA, tested backups, updates, email authentication, least-privilege access — sound simple. Keeping them enforced across every user, device, and exception is operational work. A team with tooling usually does that better than one overloaded generalist.",
+        ]
+      },
+      {
+        heading: "In-house vs outsourced IT support: the crossover math",
+        paragraphs: [
+          "Start with the visible comparison, then add the invisible labor. A twenty-user business paying $150 per user per month spends about $36,000 per year on fully managed support. A single user-support employee at the BLS median wage might cost roughly $88,000 in total compensation before equipment, training, and recruitment. On visible cost alone, outsourcing wins by miles.",
+          "At forty users, the same outsourced rate becomes $72,000 per year. Now the gap narrows. If you also need constant onsite work, application support, device staging, or compliance administration, a dedicated internal person may finally justify the cost. But remember what that person still doesn't provide: twenty-four-hour coverage, deep specialization in every discipline, or redundancy when they leave.",
+          "Then measure downtime honestly. If ten employees lose twenty minutes each during one email outage, that's more than three labor-hours gone. If their loaded cost averages $40 per hour, the incident cost over $130 before counting delayed client work. Do that twice a month and 'we don't spend much on IT' stops sounding convincing. I broke down the reactive-versus-managed side of this arithmetic in [what small-business IT support really costs](/resources/how-much-does-it-support-cost-small-business).",
+          "The mistake is choosing based only on today's pain. Run the math over three years. Include growth, turnover risk, security expectations, software licensing, hardware refresh, major projects, and the value of uninterrupted work. Cheap support that leaves the owner coordinating vendors is not cheap. It is unpaid management labor wearing a disguise."
+        ]
+      },
+      {
+        heading: "The hybrid model is often the grown-up answer",
+        paragraphs: [
+          "Once a business is large enough to hire internally, the choice often becomes less binary. A strong hybrid model puts an internal person close to users and business processes while an outside team handles monitoring, security tooling, escalation, after-hours coverage, documentation standards, and specialist projects. The internal employee stops being alone. The external team stops guessing how the business really works.",
+          "This arrangement works especially well when roles are written down. Internal IT owns first-response user support, asset inventory, vendor coordination, and business-specific applications. The provider owns patching, backup oversight, network architecture, cloud tenant hardening, escalation, and coverage outside business hours. Or the reverse — but write it down. Hybrid without role clarity is just two groups assuming the other one checked the backup.",
+        ]
+      },
+      {
+        heading: "How to choose without getting sold",
+        paragraphs: [
+          "Before hiring, write the actual job. List the systems, the number of users, required onsite presence, after-hours expectations, security duties, vendor management, projects, and documentation responsibilities. If the description reads like four jobs, that's because it is. Adjust the budget or narrow the scope before you interview people who will fail inside an impossible design.",
+          "Before signing with a provider, demand the same clarity in writing. What is included per user? What is billed hourly? How fast is response, and is that a response or a resolution? Who handles after-hours emergencies? Are backups monitored and test-restored? What security baseline is included? Who owns documentation? How do you leave, and what do they hand over when you do?",
+          "Ask both candidates and providers uncomfortable questions. What are you bad at? What kind of client is a poor fit? What happened the last time you missed something important? The quality of the answer tells you more than any polished sales deck. In-house or outsourced, you're buying judgment under pressure, not a perfect résumé.",
+          "And be suspicious of anyone who makes the decision sound obvious. A provider that always says outsourcing is the answer has a bill to protect. An internal IT advocate who always says hiring is safer may be underestimating the bench problem. The right answer depends on your size, complexity, risk, and tolerance for dependency."
+        ]
+      },
+      {
+        heading: "The decision I would make in your shoes",
+        paragraphs: [
+          "If you have under twenty users, ordinary cloud email, no heavy compliance burden, and no constant onsite equipment work, I would usually start with competent outsourced support plus one internal business owner for decisions. You get coverage and breadth without pretending a junior hire can be an entire IT department.",
+          "Between twenty and fifty users, the answer gets situational. If your team is heavily cloud-based and distributed, outsourcing often still wins. If you have multiple locations, specialized equipment, frequent device handling, or software that needs daily hand-holding, begin pricing internal help — possibly paired with outside escalation.",
+          "Above fifty users, some internal capability usually becomes valuable, but I would still think twice before making one person the whole safety net. By that stage, the question is rarely in-house versus outsourced. It's how to divide responsibility so neither side becomes a bottleneck or a blind spot.",
+          "Rather not untangle this yourself? That's reasonable. We help small businesses assess their environment, model the real three-year cost, close security gaps, and build the right support mix through our [IT management services](/services/it-management). If you want a plain-spoken second opinion before hiring or signing a contract, [contact us](/contact) and tell us your user count, locations, and what keeps breaking. We'll tell you what we'd do — including when the answer isn't us."
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: "Is outsourced IT support cheaper than hiring in-house?",
+        answer: "Usually, yes below twenty to thirty users. A managed provider often costs less than one loaded salary while covering more disciplines. Compare three-year total cost, not just monthly invoice versus salary."
+      },
+      {
+        question: "When should a small business hire its first IT person?",
+        answer: "Hire when steady work can genuinely occupy one person — often around forty to sixty users, heavy onsite equipment, specialized applications, multiple locations, or compliance demands. Complexity can move that threshold earlier."
+      },
+      {
+        question: "What is the biggest risk of in-house IT?",
+        answer: "Single-person dependency. One employee cannot cover every specialty or work every hour. If passwords, diagrams, vendor accounts, and procedures live only in that person's head, the business has a dangerous single point of failure."
+      },
+      {
+        question: "What is the biggest risk of outsourced IT?",
+        answer: "Shallow accountability. Weak providers close tickets without understanding the business or exclude important work from the monthly fee. Put scope, security coverage, documentation ownership, and exit terms in writing."
+      },
+      {
+        question: "Can in-house IT and outsourced support work together?",
+        answer: "Yes. Internal staff handle business context and first-response needs while the outside team provides monitoring, security operations, escalation, projects, and after-hours coverage. It works only when responsibilities are explicit."
+      }
+    ],
+    bottomLine: "In-house IT support buys proximity and business context at the cost of coverage, breadth, and single-person dependency. Outsourced IT support buys team depth and process at the cost of intimacy — and only works when scope and accountability are explicit. For most small businesses under twenty to thirty users, outsourcing wins on total value; beyond that, a carefully divided hybrid often beats either extreme.",
+    relatedService: {
+      label: "Build the right IT support model",
+      href: "/services/it-management"
+    }
+    },
+
 ];
