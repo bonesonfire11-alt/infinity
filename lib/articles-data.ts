@@ -953,4 +953,136 @@ export const articles: Article[] = [
     }
     },
 
+  {
+    slug: "business-internet-keeps-dropping",
+    title: "Business Internet Keeps Dropping? How to Find the Real Cause Fast",
+    excerpt: "Before you blame the ISP, prove whether the failure is internet, Wi-Fi, equipment, or one overloaded device. A practical small-office diagnostic path that ends the reboot-and-pray cycle.",
+    description: "Business internet keeps dropping? Learn how to separate ISP outages from Wi-Fi interference, failing routers, cabling problems, and capacity issues with a practical small-office troubleshooting process.",
+    keywords: [
+      "business internet keeps dropping",
+      "office internet keeps disconnecting",
+      "small business Wi-Fi problems",
+      "office Wi-Fi keeps dropping",
+      "business network troubleshooting",
+      "internet drops at work"
+    ],
+    category: "Infrastructure",
+    date: "2026-12-29",
+    readTime: "10 min read",
+    image: "/images/resources/business-internet-keeps-dropping.jpg",
+    sections: [
+      {
+        heading: "The outage that wasn't the internet",
+        paragraphs: [
+          "At 9:12 on a Monday morning, the owner of a small dental supply company sent me a photo of his router. Three laptops had dropped off Wi-Fi during a card payment, the front desk couldn't open the practice-management system, and everyone had decided the internet was down. His message was exactly what you'd expect: 'Business internet keeps dropping. Do I need a new provider?'",
+          "I asked him to do one unglamorous thing before calling the ISP: plug his laptop directly into the router with an Ethernet cable and keep working. The wired connection stayed up for two straight hours. Same modem. Same internet service. Same building. The problem wasn't the internet at all — it was an exhausted little all-in-one router shoved behind a metal cabinet, trying to cover the whole office from the worst possible location.",
+          "That distinction matters because it changes who you call, what you replace, and how much money you waste. Most repeating office outages have a pattern. Once you know how to separate the internet connection from everything behind it, the mystery gets much smaller. Not necessarily cheaper. Just smaller, measurable, and fixable."
+        ]
+      },
+      {
+        heading: "Business internet keeps dropping? First prove where it breaks",
+        paragraphs: [
+          "When people say the internet drops, they usually mean one of four different failures. Sometimes the ISP's service genuinely goes down. Sometimes the modem or router crashes. Sometimes Wi-Fi collapses while the wired network remains perfectly healthy. And sometimes one computer has a driver, VPN, DNS, or power-management problem while everyone else is fine.",
+          "Each failure feels identical from the user's chair: the browser spins, Teams drops, cloud software freezes. But the fixes are completely different. Replacing the router will not solve a weak cable line outside the building. Buying faster internet will not solve Wi-Fi interference from the neighboring suite. Reinstalling Windows will not solve an overheating modem. This is why guessing is so expensive.",
+          "The right first question is not 'Why is the internet bad?' It is 'Which layer failed?' Internet service, shared equipment, Wi-Fi, and the individual device are separate layers. You don't need to become a network engineer. You need enough evidence that the right person fixes the right layer."
+        ]
+      },
+      {
+        heading: "The ten-minute isolation test I use before blaming anyone",
+        paragraphs: [
+          "Start when the problem is actually happening. Waiting until everything feels normal again is convenient, but it destroys the evidence.",
+          "First, check whether the failure is office-wide. Can another laptop open a site? Can a phone on office Wi-Fi reach the internet? If only one computer is affected, stop troubleshooting the ISP. Look at that computer's Wi-Fi driver, VPN client, power-saving settings, dock, or network profile. Microsoft's Windows troubleshooting starts with this same isolation before moving to resets and driver checks.",
+          "Second, compare wireless with wired. Plug a laptop into the router or switch with Ethernet and test the same apps. Stable Ethernet but dropping Wi-Fi points to wireless. If both drop, focus on the modem, router, cabling, or ISP.",
+          "Third, bypass the office connection with a phone hotspot. If the laptop works there but fails on office Wi-Fi and Ethernet, suspect the building connection or shared equipment. If it fails everywhere, suspect the laptop."
+        ],
+        bullets: [
+          "Only one device drops: suspect the device, dock, VPN, driver, or power settings.",
+          "Wi-Fi drops but Ethernet stays up: suspect wireless interference, coverage, or access-point configuration.",
+          "Wired and wireless both drop: suspect modem, router, cabling, or ISP service.",
+          "Everything drops at predictable times: suspect interference, scheduled backups, power, or congestion rather than random failure."
+        ]
+      },
+      {
+        heading: "Why office Wi-Fi drops when the internet is fine",
+        paragraphs: [
+          "Wi-Fi is radio. That sounds obvious, but it's the part most troubleshooting advice skips. Radio is affected by walls, metal shelving, distance, neighboring networks, wireless phones, Bluetooth devices, microwave ovens, and the layout decisions made by whoever installed the router ten years ago.",
+          "The 2.4 GHz band is the worst offender because it has very little clean spectrum. Cisco and NETGEAR documentation make the same practical point: in the US and Canada, channels 1, 6, and 11 are the non-overlapping 2.4 GHz channels. Neighboring suites on adjacent channels can leave your signal strong and your connection unstable.",
+          "The 5 GHz band usually gives you more room and less interference, but shorter range. Wi-Fi 6E and Wi-Fi 7 can use cleaner 6 GHz spectrum on newer devices, with similar range tradeoffs. There is no magic band — only the right band for the room, device, and interference.",
+          "This is why one desk can be perfect while the conference room drops every call. Radio coverage is uneven. A localized pattern matters; an unstable wireless path can even trigger mysteries like a [network printer offline error](/resources/network-printer-offline) when the printer itself is ready."
+        ]
+      },
+      {
+        heading: "The boring hardware problems behind dramatic outages",
+        paragraphs: [
+          "The least exciting explanation is often the correct one: the equipment is too weak, too hot, too old, badly placed, or plugged into a power strip that someone kicks twice a day.",
+          "The ISP's all-in-one box combines modem, router, firewall, and Wi-Fi. In many offices it sits behind cabinets, surrounded by power bricks, supporting laptops, printers, cameras, payment terminals, guests, and cloud backups all day. Sometimes it copes. Sometimes it runs out of stability.",
+          "Cabling deserves more suspicion. A damaged Ethernet cable can pass traffic most of the time and still corrupt enough packets to make calls stutter. A loose wall jack can drop a link for half a second. Cheap unmanaged switches fail gradually. Firmware bugs are real, although midday updates can create the outage you meant to prevent.",
+          "Rebooting can help temporarily — Microsoft includes it because restarting establishes a fresh connection. But if rebooting every Tuesday is your maintenance plan, you don't have a plan. You have a recurring failure with a power button."
+        ]
+      },
+      {
+        heading: "When it really is the ISP — and how to prove it",
+        paragraphs: [
+          "ISPs absolutely have outages, line noise, failing modems, congestion, bad splitters, and maintenance windows. I'm not romantic about them. But you will get better help when your evidence is better.",
+          "Before calling, write exact times, whether wired devices dropped, what modem lights did, and how long outages lasted. Keep screenshots. 'The internet feels bad sometimes' produces a script. 'Wired Ethernet dropped at 9:42, 11:16, and 1:05 while the modem stayed powered' produces a different conversation.",
+          "Ask whether modem signal levels or event logs show errors, and ask for a technician when evidence points outside. If downtime genuinely hurts, stop treating one circuit as a design. Cellular failover exists because physical lines fail. Ubiquiti listed its UniFi 5G ISP Failover device at $99 in late December 2026, before the data plan; the right setup depends on your provider and building."
+        ]
+      },
+      {
+        heading: "Speed matters less than consistency — until you actually run out",
+        paragraphs: [
+          "Owners often try to fix instability by buying a faster package. Sometimes that helps. Often it just makes a broken connection faster between outages.",
+          "The FCC's broadband guide puts HD video teleconferencing at about 6 Mbps download for one session and telecommuting at 5-25 Mbps. Those are minimums for individual activities, not capacity planning. Cloud backups, file sync, VoIP, security cameras, software updates, and meetings overlap.",
+          "Upload speed is the quiet killer. Cable connections often advertise huge downloads with much smaller uploads, so video calls plus file sync can struggle even when a speed test looks impressive. Latency and jitter matter too; a wobbling fast connection feels worse than a consistent slower one.",
+          "Measure wired speed at different times, including upload and latency. A speed test is a snapshot, not a diagnosis."
+        ]
+      },
+      {
+        heading: "The fixes that actually stick in a small office",
+        paragraphs: [
+          "Permanent fixes are usually architectural rather than clever. Put the modem and router somewhere ventilated. Use wired Ethernet for stationary devices that matter: desktop workstations, printers, payment terminals, access points, and servers. Treat Wi-Fi as mobility, not as the entire network backbone.",
+          "Separate jobs when the office outgrows the all-in-one box. A proper router or firewall can handle the connection while ceiling-mounted access points handle coverage. For reference, Ubiquiti's US store listed the Cloud Gateway Ultra at $129 and the U7 Pro access point at $189 in late December 2026. Competent equipment often costs less than one afternoon of dead payroll.",
+          "Good placement beats raw power. Two correctly placed access points usually beat one powerful unit in a closet. Keep guests off business systems. Put critical equipment on a small UPS. Label cables. Document passwords. Replace the mystery power strip. None of this is glamorous. Most reliability isn't.",
+          "Monitor before redesigning. Basic monitoring can show whether drops align with backups, interference, ISP maintenance, or a failing switch port. Data prevents the ritual of replacing hardware in order of complaint volume."
+        ]
+      },
+      {
+        heading: "What I would do in your office this week",
+        paragraphs: [
+          "Don't start by changing providers or buying a Wi-Fi booster. Booster often means adding one more imperfect radio hop to a weak design.",
+          "Start with evidence: one day of notes, a wired-versus-wireless comparison, a hotspot test, and a map of where drops happen. Inspect heat, cables, power, placement, age, and how many jobs the ISP box performs. Push the ISP with timestamps when evidence points outside; fix internal design when it points inside.",
+          "Very small offices may only need router relocation, one cable replaced, stationary machines on Ethernet, and an after-hours firmware update. Growing offices usually need cleaner separation: business-grade routing, well-placed access points, monitoring, and backup connectivity when downtime hurts revenue.",
+          "Rather not diagnose this yourself? Fair enough — most owners have better uses for a Tuesday than interpreting modem lights. We isolate internet, Wi-Fi, and device failures, design stable office networks, and document the setup so the next outage doesn't become archaeology. Our [IT infrastructure services](/services/it-infrastructure) cover this work, and if you'd like a human to review your symptoms first, [contact us](/contact) with your office size, provider, and when the drops happen."
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: "Why does my business internet keep dropping at the same time every day?",
+        answer: "Predictable timing usually points to interference, congestion, scheduled cloud backups, power problems, or ISP maintenance rather than random failure. Compare the timing with office activity first, then test wired versus wireless during the exact window. A repeating schedule is valuable evidence."
+      },
+      {
+        question: "Should I restart the modem or the router first?",
+        answer: "If they are separate devices, power down both, start the modem first, wait until it is fully online, then start the router. If it is one combined ISP box, restart that unit once. Repeated reboots may restore service temporarily, but they are not a root-cause fix."
+      },
+      {
+        question: "Is faster internet worth buying if the connection keeps disconnecting?",
+        answer: "Not until you know whether instability or capacity is the real problem. More speed does not repair interference, failing equipment, damaged cabling, or ISP line faults. Measure wired upload, download, and consistency first; upgrade the package only if congestion is proven."
+      },
+      {
+        question: "Why is Wi-Fi worse in one room than the rest of the office?",
+        answer: "Radio coverage is uneven. Walls, metal, distance, neighboring networks, appliance interference, and access-point placement can make one room terrible while another is fine. Moving or adding a properly wired access point is usually more reliable than adding a repeater."
+      },
+      {
+        question: "When should a small business pay for backup internet?",
+        answer: "When downtime measurably costs revenue, payroll hours, payments, appointments, or safety. Cellular failover is often justified for card payments, VoIP, clinics, dispatch, and cloud-dependent operations. The right answer is economic, not emotional: compare the monthly cost with one realistic day of disruption."
+      }
+    ],
+    bottomLine: "If your business internet keeps dropping, separate the layers before spending money: device, Wi-Fi, router, modem, cabling, or ISP. Use wired-versus-wireless tests, timestamps, and hotspot comparisons to locate the failure, then fix the actual weakness — usually placement, capacity, cabling, interference, or lack of backup. Rebooting can restore service; only evidence makes the fix stick.",
+    relatedService: {
+      label: "Stabilize your office network",
+      href: "/services/it-infrastructure"
+    }
+  },
+
 ];
