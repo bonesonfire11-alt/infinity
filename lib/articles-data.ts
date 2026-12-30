@@ -1085,4 +1085,134 @@ export const articles: Article[] = [
     }
   },
 
+  {
+    slug: "managed-it-services-pricing",
+    title: "Managed IT Services Pricing: Per User, Per Device, or Flat Rate?",
+    excerpt: "Two providers can both sound reasonable while pricing completely different products. Here is how managed IT services pricing really works, what the market ranges mean, and how to compare quotes without getting fooled by the model.",
+    description: "Managed IT services pricing explained for small businesses: per-user, per-device, flat-rate, tiered, and hybrid models, realistic monthly ranges, hidden fees, and how to compare quotes fairly.",
+    keywords: [
+      "managed IT services pricing",
+      "managed IT services cost per user",
+      "per user vs per device IT pricing",
+      "managed services pricing model",
+      "MSP pricing for small business",
+      "flat rate IT support pricing"
+    ],
+    category: "IT Support",
+    date: "2026-12-30",
+    readTime: "10 min read",
+    image: "/images/resources/managed-it-services-pricing.jpg",
+    sections: [
+      {
+        heading: "The two quotes that refused to compare themselves",
+        paragraphs: [
+          "A retail owner sent me two proposals last spring with a note that deserved better punctuation: 'Why is one $1,650 a month and the other $98 per person?' She had eleven employees. Same office. Same laptops. Same assortment of printers, point-of-sale terminals, cloud software, and one server nobody wanted to admit was still important. Yet the first quote was a flat monthly number and the second looked cheaper until someone multiplied it by eleven.",
+          "That is the first problem with managed IT services pricing: the numbers rarely describe the same unit of work. One provider charges for people. Another charges for devices. A third prices the whole environment and quietly assumes nothing changes. None of these models is automatically dishonest. But each moves risk in a different direction, and unless you understand where that risk lands, the spreadsheet comparison is theater.",
+          "The second problem is that providers do not sell 'IT support' as one thing. They bundle helpdesk time, monitoring, patching, security tooling, backup oversight, vendor wrangling, documentation, and advice in different proportions. The pricing model matters, but the scope hidden inside it matters more."
+        ]
+      },
+      {
+        heading: "Managed IT services pricing is a packaging decision before it is a number",
+        paragraphs: [
+          "The pricing model decides who absorbs variation. Per-user pricing rises when you hire, but not because one employee uses a desktop, laptop, phone, and tablet. Per-device pricing reacts to equipment, not headcount. Flat-rate pricing freezes the monthly number, but somebody still pays when the environment grows beyond the assumptions. Usually that somebody is you, through project fees or renegotiation.",
+          "There is no industry-standard winner. Kaseya's 2023 Global MSP Benchmark Survey, based on responses from 1,091 MSPs, found billing spread across mixed per-user and per-device pricing, per-user pricing, per-device pricing, tiered bundles, value-based fees, and à la carte services. Anyone claiming one model is always cheaper is selling simplicity, not analysis.",
+          "I prefer a different question: which model creates the fewest arguments after the contract starts? New employee? You know the cost. New laptop? You know whether it matters. Shared warehouse tablet? Nobody has a twenty-minute email exchange about whether it is billable. That operational clarity is worth money, even when the sticker price is not lowest."
+        ]
+      },
+      {
+        heading: "Per-user pricing: clean, predictable, and occasionally padded",
+        paragraphs: [
+          "Per-user pricing charges a fixed monthly amount for every supported person. In the US and Canadian small-business market, comprehensive plans commonly land around $100 to $250 per user per month. Narrower monitoring-only plans sit at the low end; stronger security, backup, compliance, or strategic support pushes toward the high end. Published MSP pricing guides often cluster around $100-$200, but real quotes move with scope, geography, and response expectations.",
+          "The model shines where employees use multiple devices. Your accountant with a desktop, laptop, and phone costs the same as your salesperson with one laptop. Budgeting is easy, new-hire math is easy, and the provider has an incentive to standardize the whole person rather than argue about which screen is covered.",
+          "The catch is the definition of a user. Are part-time employees billed at the full rate? What about contractors, seasonal staff, shared inboxes, and the owner with three email accounts? Some providers count mailbox licenses. Others count humans. Others count anyone who might open a ticket. Get the definition in writing, because a twelve-person company can accidentally become a nineteen-user company without hiring anyone."
+        ],
+        bullets: [
+          "Best fit: office teams where most people use more than one device.",
+          "Watch for: minimum seats, part-time user definitions, and annual escalators.",
+          "Good sign: the quote states what a user receives — helpdesk, security, patching, backup, onboarding, and device coverage."
+        ]
+      },
+      {
+        heading: "Per-device pricing: precise where people share machines",
+        paragraphs: [
+          "Per-device pricing assigns a monthly cost to each managed endpoint or piece of infrastructure. Workstations are often priced in the tens of dollars per month, while servers, firewalls, and network equipment cost more because they carry more responsibility. Public pricing examples vary widely — roughly $30-$100 per workstation and $100-$300 or more per server is a useful orientation, not a universal tariff.",
+          "This model works when machines, not people, define the workload. Warehouses, clinics, retail counters, production floors, and shared-front-desk environments often have more users than computers. Charging per person would be absurd when six employees rotate through two terminals. Per-device pricing can also expose waste: old workstations still enrolled in monitoring or forgotten servers still being patched.",
+          "Its weakness is administrative creep. Every new laptop, access point, camera server, or spare machine can become a billing conversation. Some providers exclude mobile devices; some charge for them; some bundle them into the workstation. If you choose per-device pricing, insist on a live asset inventory attached to the agreement. Otherwise you are buying a number that changes whenever someone discovers forgotten hardware."
+        ],
+        bullets: [
+          "Best fit: shared workstations and environments with more users than seats.",
+          "Watch for: ambiguous treatment of phones, spare machines, servers, firewalls, and switches.",
+          "Good sign: the agreement includes an asset inventory and a rule for adding or removing equipment."
+        ]
+      },
+      {
+        heading: "Flat-rate, tiered, and à la carte pricing: three kinds of certainty",
+        paragraphs: [
+          "Flat-rate pricing offers one monthly number for the whole environment. Owners love it because it is easy to budget. Providers offer it when the environment is stable enough to predict. The danger sits in the assumptions: how many users, devices, sites, projects, onsite visits, and after-hours emergencies were priced into that number? A flat fee is not magically comprehensive. It is a bet written as a round figure.",
+          "Tiered pricing packages services into levels such as monitoring-only, standard support, and premium security. It can separate basic maintenance from deeper protection. It can also be manipulative when the tier everyone actually needs is the expensive one and the cheap tier exists only to win the first meeting. If basic excludes patching responsibility, backup verification, or baseline security, it may not be a real service level — just an admission ticket.",
+          "À la carte pricing lets you buy only monitoring, backup management, security, or helpdesk. That makes sense when competent internal IT already exists. It is a poor substitute for ownership when nobody internally is accountable. If you are weighing staff against outside coverage, the broader [in-house vs outsourced IT support decision](/resources/in-house-vs-outsourced-it-support) matters more than any pricing label."
+        ]
+      },
+      {
+        heading: "What realistic managed IT services pricing looks like in practice",
+        paragraphs: [
+          "Put the models on one fictional but realistic office: twelve employees, fifteen computers, one local server, one firewall, cloud email, and ordinary business-hours support. At $150 per user, a full per-user plan costs $1,800 per month. At $60 per computer, plus $150 for the server and $40 for the firewall, the infrastructure bill is $1,090 before asking whether user helpdesk, email administration, and onboarding are included. The second quote is not automatically cheaper. It is covering a different product.",
+          "Now change the shape of the business. A twenty-person shop floor shares eight computers, has no local server, and needs rapid support for scanning, printing, and cloud applications. Per-user pricing at even $120 would cost $2,400 per month. A well-scoped device-oriented plan may cost far less because the workload follows the machines. Reverse the shape — twelve consultants each carrying a laptop and phone — and per-user pricing becomes easier to administer.",
+          "Software licensing is another comparison trap. Microsoft lists Microsoft 365 Business Standard at $14 per user per month on an annual subscription. Some managed-service quotes bundle licenses; many do not. If one proposal includes email licensing, endpoint protection, backup storage, and security monitoring while another covers only labor, comparing monthly totals is meaningless. Break out licenses, labor, security tooling, backup, projects, and onsite work as separate rows.",
+          "For the wider budget context, see [what small-business IT support really costs](/resources/how-much-does-it-support-cost-small-business); the sharper point here is predictability when your environment changes."
+        ]
+      },
+      {
+        heading: "The line items that quietly distort every quote",
+        paragraphs: [
+          "The first hidden line is onboarding. A responsible provider often has to document your network, deploy agents, clean up patching, standardize accounts, and untangle old vendor access before support can begin. Charging for that is not inherently wrong. What is wrong is discovering it after comparing monthly fees. Ask whether onboarding is free, fixed-fee, or roughly equal to a month of service.",
+          "The second is the boundary between support and projects. Adding a user is usually support. Moving the office is a project. Replacing one failed laptop may be support; replacing ten laptops as a refresh is project work. Migrating email, installing a firewall, rebuilding a server, running cable, and responding to a major security incident are often excluded. Neither model protects you if the project boundary is vague.",
+          "The third is timing. Business-hours helpdesk is cheaper than after-hours coverage. A four-hour response target costs less than a fifteen-minute target. And response is not resolution: a provider can 'respond' instantly with a ticket confirmation while your office remains down all afternoon."
+        ],
+        bullets: [
+          "Ask whether backup includes monitoring only, test restores, cloud storage, Microsoft 365 data, or all four.",
+          "Ask whether endpoint security licensing is included or passed through separately.",
+          "Ask whether onsite visits, after-hours emergencies, vendor coordination, and employee onboarding are inside the monthly fee.",
+          "Ask who owns documentation and administrator access when the contract ends."
+        ]
+      },
+      {
+        heading: "How I would compare managed IT services pricing before signing",
+        paragraphs: [
+          "Build one ugly spreadsheet. Put every provider down the side and force every quote into the same rows: users, workstations, servers, network devices, licenses, security tooling, backup scope, helpdesk hours, response commitments, onsite support, onboarding, projects, contract term, increase clause, minimum seats, and exit handover. Do not let anyone leave a row blank with a smile. Blank rows are where budget surprises breed.",
+          "Then run three scenarios, not one. Today's environment. Ten percent growth. One painful change — perhaps two new employees, three replacement laptops, and one office move. Per-user pricing will scale with people. Per-device pricing will react to equipment. Flat-rate pricing may hold steady until the provider invokes the assumptions page. The right model is the one whose behavior you can predict before the invoice arrives.",
+          "Finally, interview the exclusions. Ask what the provider deliberately does not cover, which client type is a bad fit, and what caused the last billing dispute. Good providers answer plainly because they know where their edges are. Weak providers keep saying everything is included until the contract proves otherwise.",
+          "Rather not dissect three proposals yourself? That is reasonable. We help small businesses inventory the environment, normalize competing quotes, close scope gaps, and choose support that stays predictable after the honeymoon. Our [managed IT services](/services/it-management) are built around clear responsibility rather than vague bundles, and you can [contact us](/contact) for a plain-spoken review before you sign anything."
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: "Is per-user or per-device managed IT services pricing better?",
+        answer: "Neither is universally better. Per-user pricing fits people using several devices; per-device pricing fits shared workstations and equipment-heavy environments. Compare scope and how the bill behaves as you change."
+      },
+      {
+        question: "What is a fair monthly price for managed IT services?",
+        answer: "Comprehensive small-business support commonly falls around $100-$250 per user per month, depending on security, backup, compliance, response time, and onsite requirements. Compare inclusions and exclusions before calling a quote fair."
+      },
+      {
+        question: "Why does one MSP quote include Microsoft 365 and another does not?",
+        answer: "Some providers bundle licensing while others pass it through separately. Microsoft 365 Business Standard is published at $14 per user per month annually, so bundling materially changes the comparison."
+      },
+      {
+        question: "Are setup or onboarding fees normal for managed services?",
+        answer: "Yes, especially when the provider must document systems, deploy tools, correct neglect, or take over from another vendor. Ask what the fee includes and how pre-existing problems will be handled."
+      },
+      {
+        question: "What should be written into a managed IT services agreement?",
+        answer: "At minimum: supported users and assets, service hours, response commitments, security and backup scope, project boundaries, onsite coverage, licensing responsibility, price increases, contract term, and exit handover."
+      }
+    ],
+    bottomLine: "Managed IT services pricing is not a contest between per-user, per-device, and flat-rate labels. It is a test of how clearly risk, responsibility, and change are allocated. Normalize the scope, expose licensing and exclusions, model growth, and choose the agreement that stays understandable when your business moves — not the one with the friendliest first number.",
+    relatedService: {
+      label: "Review managed IT support options",
+      href: "/services/it-management"
+    }
+  },
+
 ];
