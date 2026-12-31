@@ -1215,4 +1215,125 @@ export const articles: Article[] = [
     }
   },
 
+  {
+    slug: "outlook-search-not-working",
+    title: "Outlook Search Not Working? How to Fix Missing Email Results for Good",
+    excerpt: "Outlook search usually fails before email disappears. Here is the careful diagnostic order that separates a bad search scope, a sync limit, a stopped Windows service, and a broken index — without making the problem worse.",
+    description: "Outlook search not working in a small business? Diagnose missing or incomplete email results, fix Windows Search indexing, rebuild the catalog safely, and know when the real problem is the Outlook profile or data file.",
+    keywords: [
+      "Outlook search not working",
+      "Outlook search missing emails",
+      "Outlook not finding emails",
+      "rebuild Outlook search index",
+      "Outlook indexing status",
+      "Windows Search Outlook problem",
+    ],
+    category: "Email",
+    date: "2026-12-31",
+    readTime: "10 min read",
+    image: "/images/resources/outlook-search-not-working.jpg",
+    sections: [
+      {
+        heading: "The invoice that was there all along",
+        paragraphs: [
+          "At 8:12 on a Tuesday morning, a bookkeeper I work with was staring at an empty Outlook search box and quietly panicking. A client insisted the invoice had been sent. She typed the company name. Nothing. She typed the invoice number. Nothing. Then she searched exact words from the subject line, the digital equivalent of rattling a locked door. Still nothing. Five minutes later she found the message on her phone in seconds, forwarded it to herself, and muttered the sentence every office eventually produces: 'I hate this machine.'",
+          "That scene is why Outlook search not working is such a deceptive problem. The missing email usually hasn't vanished. More often, Outlook is searching the wrong place, Windows hasn't finished cataloging the mailbox, the local copy only contains recent mail, or the search service underneath everything has stopped doing its job. Rebuilding the index can fix it — but rebuilding first is like replacing the office lock before checking whether you're using the right key.",
+          "I'm going to walk through the order I use on real business computers. It's slower for the first ten minutes and much faster overall, because each step tells you something before you change anything.",
+        ],
+      },
+      {
+        heading: "First, identify which Outlook is failing",
+        paragraphs: [
+          "Microsoft now supports two different Outlook experiences on Windows, and they do not fail in the same way. In classic Outlook — the desktop application most businesses have used for years — local indexing matters heavily. In the new Outlook for Windows, search behavior is controlled more through settings such as scope, offline retention, and whether deleted items are included. Microsoft's own test is simple: if you see Settings on the ribbon, you're in the new Outlook; if you don't, treat it as classic.",
+          "Before touching either one, open Outlook on the web and run the same search there. This is the cleanest test in the entire process. If the web version finds the email immediately, the mailbox is probably healthy and the problem lives on the PC. If the web version can't find it either, stop blaming indexing. You may be searching the wrong mailbox, using words that aren't in the message, looking at a shared mailbox you don't actually have open, or dealing with retention and archiving rules.",
+          "That one comparison prevents hours of superstition. It also separates search trouble from delivery trouble. If messages never arrive in the first place, that's a different diagnostic path, covered in our guide to [business email not receiving emails](/resources/business-email-not-receiving-emails).",
+        ],
+      },
+      {
+        heading: "Outlook search not working: diagnose before you rebuild",
+        paragraphs: [
+          "Most advice online starts with 'rebuild the index.' I understand why. It sometimes works, and it's easy to write. But a rebuild discards the existing search catalog, so a user who had partial results can end up with no local results until indexing catches up. On a large mailbox, that is not a five-minute inconvenience.",
+          "In classic Outlook, click the Search box, open Search Tools on the ribbon, and choose Indexing Status. If Outlook says items remain to be indexed, write the number down. Wait five minutes and check again. A falling number is good news even if search still feels broken; the catalog is being built. Microsoft's guidance also notes that Outlook data indexing happens while Outlook is running, so closing the app and going home can keep the index permanently incomplete.",
+          "Laptops add another trap. Windows can reduce or pause indexing when the machine is busy or trying to preserve battery. In performance cases, Microsoft recommends allowing the indexer as much as 24 hours to rebuild. That's miserable advice when somebody needs email now, but it's honest. The practical move is to leave the machine plugged in, keep Outlook open, and verify progress instead of repeatedly resetting the catalog.",
+        ],
+      },
+      {
+        heading: "Check the boring settings that cause most 'missing' results",
+        paragraphs: [
+          "The least technical settings cause a ridiculous amount of pain. Search scope is first. If Outlook is set to Current Folder, it will cheerfully ignore the rest of the mailbox. In new Outlook, Microsoft says multi-account search isn't currently supported; select each account and search All Folders. Classic Outlook offers All Mailboxes, Current Mailbox, Current Folder, subfolders, or all Outlook items — useful only if someone notices which one is active.",
+          "The second setting is local retention. New Outlook has an Offline setting controlling how many days of email are saved; classic Outlook with Cached Exchange Mode has a similar sync slider. If the computer keeps only twelve months locally, a search for a three-year-old message can look broken while the message remains on the server. Outlook on the web is again the referee.",
+          "The third is Deleted Items. New Outlook can include that folder in search results, but the setting must be enabled. People delete a message, forget, then search everywhere except the folder containing it. Shared mailboxes create their own confusion: being able to read one does not always mean the local index contains it as expected.",
+          "Finally, look for too many results rather than too few. Broad terms can bury or omit older messages from the visible set. Search a distinctive phrase, sender, or tighter date range. A vague search for 'invoice' is not a test; it's an anxiety ritual.",
+        ],
+        bullets: [
+          "Confirm whether you're searching Current Folder, Current Mailbox, All Mailboxes, or All Outlook Items.",
+          "Compare the same search in Outlook on the web before changing the PC.",
+          "Check how much mail is stored locally or offline.",
+          "Include Deleted Items if the missing message may have been deleted.",
+          "Use a distinctive phrase, sender, or date range rather than a generic word.",
+        ],
+      },
+      {
+        heading: "Make sure Windows Search is actually allowed to do its job",
+        paragraphs: [
+          "Classic Outlook doesn't build its search index in isolation. It depends on Windows Search. Press the Windows key, type services.msc, open the Services console, and find Windows Search. Microsoft says it should be running, with Startup type set to Automatic or Automatic (Delayed Start). If it's stopped, start it. If it's disabled, you've found a real fault rather than a mysterious Outlook mood.",
+          "Next, close Outlook and open Indexing Options from the Control Panel. Microsoft Outlook should appear in the included locations. If it doesn't, select Modify and enable it. Then open Advanced, move to File Types, find msg, and confirm it is set to index properties and file contents. Microsoft also expects the filter description to show Office Outlook MSG IFilter. If that filter is missing, the problem may sit in the Office installation itself, not the mailbox.",
+          "Here's the uncomfortable part some optimization guides skip: aggressive 'debloat' scripts and privacy tools sometimes disable indexing services to save a few resources. On a business machine, that trade is usually terrible. You save almost nothing that matters and lose fast access to years of communication. I'd rather remove three unused applications than cripple the service everyone depends on twenty times a day.",
+        ],
+      },
+      {
+        heading: "Rebuild the Outlook search index the right way",
+        paragraphs: [
+          "Once scope, sync, service, and indexing locations have been checked, a rebuild is justified. Close Outlook. Open Control Panel, then Indexing Options, then Advanced. Under Troubleshooting, choose Rebuild and confirm. Windows will warn that rebuilding can take a long time. Believe it.",
+          "After the rebuild starts, don't treat the machine like a cooking timer you can keep opening. Reopen Outlook and let it run, preferably with the laptop plugged in. Check Indexing Status periodically rather than repeating the same failing search every thirty seconds. A decreasing count means progress. A number that refuses to move after hours means you've learned something useful: the index isn't merely incomplete, it's stuck.",
+          "The rebuild does not delete email. It rebuilds the catalog used to find email. That's an important distinction, but don't let it make you careless. If a computer already has disk errors, a damaged data file, or a failing drive, hammering it with indexing can expose the next problem. For a business owner, the goal isn't to become a part-time search mechanic. It's to reach a stable result and understand why it happened.",
+        ],
+      },
+      {
+        heading: "When the index isn't the real problem",
+        paragraphs: [
+          "If a rebuild stalls or search breaks again within days, stop repeating the same fix. Run an Office repair next. Windows offers Quick Repair and Online Repair for Microsoft 365; Microsoft describes Online Repair as the more thorough option. It takes longer, but it can correct damaged program files and missing filters that indexing settings can't.",
+          "The next test is a new Outlook profile. Create one, add the same mailbox, and test search there. If it works, the old profile or data configuration is suspect — very different from saying Windows is broken. Profile trouble often travels with repeated credential prompts or syncing that never finishes. If password prompts are part of the picture, read our guide to the [Outlook password prompt loop](/resources/outlook-keeps-asking-for-password) before changing everything at once.",
+          "Data files matter too. Microsoft provides SCANPST.EXE, the Inbox Repair tool, for diagnosing Outlook data-file errors, and recommends backing up before repair. That's especially relevant for PST archives. For Exchange and Microsoft 365 accounts, an OST is often only a cached copy, but don't casually delete it because a forum post told you to. Unsynced changes or a misconfigured account can turn a search annoyance into a recovery project.",
+          "Mailbox size is the final constraint. Microsoft's Windows Search performance documentation says a typical computer indexes fewer than 30,000 items, a power user's machine may reach 300,000, and performance problems can begin beyond 400,000. The indexer can handle up to one million items, while a mailbox above six million items may degrade it. Most small businesses aren't near six million, but decade-old PST collections make the ceiling less imaginary than it sounds.",
+        ],
+      },
+      {
+        heading: "What this costs a small business — and when to hand it off",
+        paragraphs: [
+          "Search trouble looks trivial until you price it. Suppose eight employees each lose eight minutes a day hunting for messages or asking whether an email arrived. Across twenty working days, that's more than twenty-one staff hours a month. At a loaded cost of $35 per hour, you're near $750 monthly for a problem people describe as 'annoying.' The arithmetic is rough, but tiny friction becomes payroll leakage when it repeats across a team.",
+          "The prevention is boring standardization. Keep Outlook versions consistent where possible. Don't let cleanup utilities disable Windows Search. Decide how much mail must be available offline. Review indexing after major Windows or Office updates. And document which mailboxes are primary, shared, archived, or stored in old PST files. Search problems multiply when nobody knows where the truth lives.",
+          "Rather not deal with this yourself? That's reasonable. Search sits at the intersection of Outlook, Windows, mailbox settings, local storage, and user habits, so fixing one laptop is rarely the whole answer. Our [managed IT support](/services/it-management) includes the unglamorous standardization that keeps email usable, and you can [contact us](/contact) if you'd rather have a specialist trace it once.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Why can my phone find an email that Outlook on my PC cannot?",
+        answer: "Your phone may be searching the server or its own synchronized copy, while classic desktop Outlook depends on local indexing. If Outlook on the web finds the message too, suspect the PC's scope, sync window, index, profile, or Windows Search service.",
+      },
+      {
+        question: "How long does rebuilding the Outlook search index take?",
+        answer: "Mailbox size, disk speed, activity, battery settings, and the rest of the Windows index all matter. Small mailboxes may finish in hours; Microsoft recommends allowing up to 24 hours in performance cases. The remaining-item count should steadily fall.",
+      },
+      {
+        question: "Does rebuilding the search index delete my emails?",
+        answer: "No. It recreates the catalog used to find items, not the mailbox contents. Results may be incomplete while the catalog rebuilds, which is why it shouldn't be the first impulsive step.",
+      },
+      {
+        question: "Is Outlook search different for Microsoft 365, POP, and IMAP accounts?",
+        answer: "Yes. Microsoft 365 and connected Exchange accounts can use server-side search in many scenarios. POP, IMAP, PST archives, and cached local data rely more heavily on local indexing, so behavior can differ by account.",
+      },
+      {
+        question: "When should a business call IT support for Outlook search problems?",
+        answer: "Call when several users are affected, indexing never progresses, Windows Search won't stay running, deeper corruption appears, or staff lose meaningful time weekly. Recurring failure is a systems problem, not a user problem.",
+      },
+    ],
+    bottomLine: "Outlook search failure is a diagnosis problem before it is an indexing problem. Test web results, scope, offline retention, and Windows Search before rebuilding. If it returns, inspect Office, profiles, data files, and mailbox size — or hand the chain to someone who fixes it systematically.",
+    relatedService: {
+      label: "Get business email support",
+      href: "/services/business-email"
+    }
+  },
+
 ];
