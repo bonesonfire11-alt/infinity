@@ -1336,4 +1336,125 @@ export const articles: Article[] = [
     }
   },
 
+  {
+    slug: "microsoft-365-business-basic-vs-standard",
+    title: "Microsoft 365 Business Basic vs Standard: Which Plan Fits a Small Business?",
+    excerpt: "The $7 difference looks simple until one employee needs real Excel, another loses work offline, and the owner discovers web-only apps are not quite the same product. Here is the honest small-business decision.",
+    description: "Microsoft 365 Business Basic vs Standard compared for small businesses: real 2027 prices, desktop app differences, offline work, hidden licensing traps, and when each plan is worth it.",
+    keywords: [
+      "Microsoft 365 Business Basic vs Standard",
+      "Microsoft 365 Business Basic vs Business Standard",
+      "Microsoft 365 Business Standard price",
+      "Microsoft 365 Business Basic desktop apps",
+      "best Microsoft 365 plan for small business",
+      "Microsoft 365 licensing small business"
+    ],
+    category: "Cloud & Email",
+    date: "2027-01-01",
+    readTime: "10 min read",
+    image: "/images/resources/microsoft-365-business-basic-vs-standard.jpg",
+    sections: [
+      {
+        heading: "The spreadsheet that broke the cheap plan",
+        paragraphs: [
+          "A landscaping company owner called me after his office manager quit using the shared estimate workbook. Not quit the company — quit the workbook. She had started keeping her own copy because the browser version of Excel felt slow, one macro would not run, and the formatting shifted every time she opened a complicated sheet. Meanwhile, the owner was looking at a renewal email and asking why he should pay twice as much for Microsoft 365 Business Basic vs Standard when both plans said Word, Excel, PowerPoint, Outlook, Teams, and OneDrive.",
+          "On paper, he was right to be suspicious. Microsoft does not make the difference obvious unless you read the small print. Both plans can run a small business perfectly well. Both include professional email and cloud storage. Neither is a fake or crippled product. But one detail — installed desktop apps — changes how the software behaves in the hands of real employees.",
+          "I've seen companies save money with Basic and never miss Standard. I've also watched a business lose more in one month of staff frustration than the upgrade would have cost for three years. The correct answer is not 'always buy Standard.' It is 'know exactly which kind of work your team does before you choose.'"
+        ]
+      },
+      {
+        heading: "Microsoft 365 Business Basic vs Standard: the real difference",
+        paragraphs: [
+          "The shortest honest answer is this: Business Basic gives you the web and mobile versions of Microsoft's apps, while Business Standard adds the fully installed desktop versions for Windows and Mac. That single distinction drives most of the practical differences people notice later — offline work, advanced Excel features, add-ins, macros, mail profiles, large-file performance, and the familiar ribbon behavior people expect after years of using Office.",
+          "Almost everything else is closer than the marketing makes it look. Both plans include business email on your domain, Microsoft Teams, OneDrive storage, web versions of the core apps, security basics, and administration for up to 300 users. This is not a case where the cheaper plan lacks email or the expensive plan secretly owns your files."
+        ]
+      },
+      {
+        heading: "The real 2027 prices, including the trap in the comparison table",
+        paragraphs: [
+          "As of January 1, 2027, Microsoft's US list pricing for the standard annual-commitment plans with Teams is $7 per user per month for Business Basic and $14 per user per month for Business Standard. Those are the current prices after Microsoft's July 1, 2026 commercial pricing update; existing customers generally keep older rates until renewal, so your tenant invoice may not match the public page yet. Microsoft also lists no-Teams variants at $5.40 for Basic and $10.79 for Standard in markets where those SKUs are offered. You can confirm the current figures on [Microsoft's official licensing update](https://www.microsoft.com/en-us/licensing/news/2026-m365-packaging-pricing-updates).",
+          "The comparison table has two traps. First, those prices assume an annual commitment even though they are shown as monthly numbers. Month-to-month flexibility usually costs more. Second, Microsoft prominently promotes Copilot-bundled SKUs. Business Standard with Copilot appears at a much higher price than plain Business Standard, which makes casual shoppers think the normal plan jumped dramatically. It did rise — from $12.50 to $14 in the 2026 update — but the Copilot bundle is a different package, not the baseline.",
+          "For a ten-person company, plain Basic is $70 per month at list price and plain Standard is $140. Annualized, the difference is about $840 before tax. That is real money for a small business. It is also roughly the cost of one staff member losing twenty minutes a week for a year at a loaded cost of $40 an hour. Software savings can be genuine and still be terrible arithmetic."
+        ]
+      },
+      {
+        heading: "What both plans already do well",
+        paragraphs: [
+          "It is worth giving Basic credit before criticizing it. For many tiny businesses, it is a serious productivity platform rather than a starter toy. You get professional email at your own domain, shared calendars, Teams meetings and chat, cloud file storage, browser access to Office documents, and central user administration. Microsoft's current plan documentation lists 1 TB of OneDrive storage per user for both plans, and both are designed for organizations up to 300 users.",
+          "If your company is still running on a patchwork of free Gmail accounts, personal Dropbox folders, and one mysterious Excel file named final-final2, either plan is a massive improvement. The ownership change matters more than the feature comparison. Company mailboxes belong to the company. Files have a business home. Departing employees can be removed properly. Multi-factor authentication can be enforced instead of requested hopefully."
+        ],
+        bullets: [
+          "Both plans include custom business email, Teams, OneDrive, web Office apps, and central administration.",
+          "Both target businesses with up to 300 users.",
+          "The meaningful dividing line is desktop Office, not whether you get real email or real cloud storage."
+        ]
+      },
+      {
+        heading: "When Business Basic is enough — and when it is quietly perfect",
+        paragraphs: [
+          "Business Basic is enough when the browser is genuinely the workplace. I see this in small service companies where most writing is short, spreadsheets are simple, documents are collaborative, and nobody relies on complex Office add-ins. A coordinator opens quotes in a browser. Technicians use phones. The owner reviews invoices from a laptop at night. In that environment, paying double for desktop software can be waste.",
+          "It also works surprisingly well for mixed teams when licenses are assigned thoughtfully. The field crew may need only email, Teams, OneDrive, and mobile access. A part-time bookkeeper using cloud accounting software may not need desktop Office either. Basic can cover those people without pretending every employee has identical needs.",
+          "The honest downside is discipline. Basic depends on a decent connection more than desktop Office does. Microsoft says OneDrive files can be accessed offline, but offline browser-based work is not the same experience as opening a fully installed application and simply continuing through a bad connection. If your team works from job sites, rural areas, client offices, or airplanes, test reality before assuming the checkbox solves the problem.",
+          "My rule is simple: if nobody can name a desktop-only feature they use, Basic deserves a trial. If three people immediately say 'macros,' 'offline,' 'add-ins,' or 'the way Outlook used to work,' stop trying to save the seven dollars."
+        ]
+      },
+      {
+        heading: "When Standard pays for itself in the first week",
+        paragraphs: [
+          "Standard earns its keep the moment real desktop work appears. Microsoft Learn describes Business Standard as including desktop versions of Outlook, Word, Excel, PowerPoint, and OneNote, with one license covering fully installed apps on up to five PCs or Macs, five tablets, and five mobile devices per user. That matters because serious business documents are not always simple documents.",
+          "Excel is the obvious example. Advanced formulas, Power Query workflows, macros, large models, third-party add-ins, and meticulous formatting belong in desktop Excel. Word has similar edges with long documents, exact layout control, references, and legacy templates. Desktop Outlook still matters to users who live in rules, multiple accounts, shared mailboxes, local archiving habits, or simply the interface they have used for a decade.",
+          "There is also an emotional cost vendors rarely mention. Employees do not complain about a license SKU. They complain that 'Excel is weird now' or 'my files don't open right.' Every workaround becomes a private copy, an exported attachment, or a parallel process. That is how businesses end up with three versions of the truth. Standard is often cheaper than the cleanup.",
+          "Does every office need it? No. But if your operations run through estimating spreadsheets, financial models, mail merges, detailed proposals, or long reports, the desktop suite is not a luxury feature. It is the point of buying Microsoft in the first place."
+        ]
+      },
+      {
+        heading: "The hidden licensing traps owners step into",
+        paragraphs: [
+          "The first trap is assuming Microsoft 365 Apps for Business is the same as Business Standard. It is not. Apps for Business focuses on the desktop applications and OneDrive, but it does not give you the same business email service. If you need hosted business email, compare Basic and Standard properly rather than patching the wrong combination together.",
+          "The second trap is mixing licenses without a map. In practical terms, a tenant can contain different licenses for different employees, and that can be smart. But 'can' does not mean 'casually.' Write down who needs desktop Office, who needs only web access, who owns shared mailboxes, and what happens when someone changes roles. Otherwise renewal season turns into archaeology.",
+          "The third trap is buying Copilot before fixing basic work habits. AI features are useful, but they do not organize a chaotic SharePoint library, enforce MFA, or tell staff which version of a proposal is authoritative. If you are still deciding between Microsoft and Google at the platform level, step back and read our [Microsoft 365 vs Google Workspace comparison](/resources/microsoft-365-vs-google-workspace-small-business). Licensing optimization comes after platform direction, not before it.",
+          "Finally, licenses do not equal configuration. Neither plan migrates mailboxes, sets SPF/DKIM/DMARC correctly, structures OneDrive and SharePoint, or removes former employees. The monthly SKU is only permission to use the tools."
+        ]
+      },
+      {
+        heading: "How I choose for a ten-person business",
+        paragraphs: [
+          "I start with roles rather than org charts. Write every person's name in one of three columns: browser-first, desktop-dependent, or uncertain. Browser-first means short documents, simple spreadsheets, cloud apps, and mostly phone or browser access. Desktop-dependent means advanced Excel, large files, offline work, specific Office add-ins, or heavy Outlook workflows. Uncertain means watch what they do for a week rather than asking them what they think they need.",
+          "Then I price three honest configurations: everyone on Basic, everyone on Standard, and a deliberate split. For ten users, all Basic is $840 per year at current annual-commitment list pricing. All Standard is $1,680. A split with six Basic users and four Standard users is about $1,176 per year. That middle option often wins because it puts the expensive license only where the work justifies it.",
+          "The last test is migration friction. If you are coming from years of desktop Office files, Standard usually lowers the emotional cost because the environment feels familiar. If you are a young cloud-native company already working in browsers, Basic is less disruptive. Either way, pilot with two real users before assigning licenses to everyone. Not hypothetical users — real people with real files and deadlines."
+        ]
+      },
+      {
+        heading: "Rather not deal with Microsoft licensing yourself?",
+        paragraphs: [
+          "The uncomfortable truth is that Basic versus Standard is only the visible decision. Underneath it sit tenant setup, domain verification, mailbox migration, user security, sharing permissions, device sign-in behavior, backup assumptions, and offboarding. A business can choose the cheaper plan correctly and still create an expensive mess by configuring it casually.",
+          "Rather not deal with this yourself? That is reasonable — licensing is boring right up until it becomes expensive. Our [business email services](/services/business-email) cover the setup and migration side, while our [managed IT support](/services/it-management) keeps licensing, security, users, and devices aligned after the initial decision. If you want a second pair of eyes before renewing, [contact us](/contact) with your current invoice and user count. Sometimes the saving is real. Sometimes the upgrade is cheaper than the chaos. The trick is knowing which one you're looking at."
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: "Does Microsoft 365 Business Basic include desktop Office apps?",
+        answer: "No. Business Basic includes web and mobile versions of Word, Excel, PowerPoint, and Outlook. Business Standard adds the installed desktop versions for Windows and Mac."
+      },
+      {
+        question: "Is Microsoft 365 Business Standard worth the extra cost?",
+        answer: "It is worth it when employees depend on desktop Excel, offline work, Office add-ins, advanced formatting, macros, or classic Outlook workflows. For browser-first teams with simple documents, Business Basic may be enough."
+      },
+      {
+        question: "Can a small business mix Business Basic and Business Standard licenses?",
+        answer: "Yes, different employees can carry different licenses in the same tenant. This is often the most cost-effective setup, but document who receives which license and review assignments as roles change."
+      },
+      {
+        question: "What is the price difference for ten users?",
+        answer: "At January 2027 US annual-commitment list prices, ten Basic users cost $70 per month and ten Standard users cost $140 per month — a $70 monthly or roughly $840 annual difference before taxes and provider discounts."
+      }
+    ],
+    bottomLine: "Business Basic is enough for browser-first teams; Business Standard is worth the extra cost when desktop Office is part of daily work. Price by role, pilot with real users, and never confuse buying licenses with configuring the platform.",
+    relatedService: {
+      label: "Get Microsoft 365 setup help",
+      href: "/services/business-email"
+    }
+  },
+
 ];
