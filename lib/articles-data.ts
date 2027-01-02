@@ -1457,4 +1457,140 @@ export const articles: Article[] = [
     }
   },
 
+  {
+    slug: "outlook-keeps-crashing",
+    title: "Outlook Keeps Crashing? How to Fix It Without Losing Email",
+    excerpt: "Safe mode, add-ins, Office repair, profiles, data files, and the mistakes that turn a ten-minute Outlook crash fix into a week of missing mail. A practical small-business troubleshooting order that actually protects your data.",
+    description: "Outlook keeps crashing? Learn the correct small-business troubleshooting order: classic vs new Outlook, safe mode, add-ins, Office repair, profiles, OST/PST files, and when to stop guessing.",
+    keywords: [
+      "Outlook keeps crashing",
+      "Outlook crashes on startup",
+      "Outlook keeps freezing",
+      "Outlook safe mode",
+      "repair Outlook data file",
+      "Microsoft Outlook troubleshooting"
+    ],
+    category: "Email",
+    date: "2027-01-02",
+    readTime: "10 min read",
+    image: "/images/resources/outlook-keeps-crashing.jpg",
+    sections: [
+      {
+        heading: "The crash that always picks the worst possible morning",
+        paragraphs: [
+          "A bookkeeping manager once called me at 8:40 in the morning with a problem I hear constantly: \"Outlook keeps crashing every time I open payroll instructions from the external accountant.\" Every single time. The rest of the office was fine, webmail was fine, and the owner had already spent twenty minutes restarting the computer because restarting is what everyone does first when nobody knows what else to do.",
+          "By the time I looked at it, the machine had been rebooted four times, the user had clicked through two safe-mode prompts without reading them, and someone had nearly deleted her Outlook profile because a forum post said that would 'reset everything.' It would have reset something, all right — including the local data file association nobody had backed up.",
+          "If Outlook keeps crashing in your business, don't start by deleting things. Outlook is usually complaining about one of six layers: the app itself, an add-in, the Windows or Office update state, the mail profile, a local data file, or the machine underneath it. The trick is testing them in an order that creates evidence instead of a second problem."
+        ]
+      },
+      {
+        heading: "Outlook keeps crashing: first, work out which Outlook you have",
+        paragraphs: [
+          "This sounds pedantic until you realize how many troubleshooting instructions now apply to only one version. Classic Outlook for Windows is the traditional desktop application with COM add-ins, multiple mail profiles, local PST support, and decades of accumulated weirdness. New Outlook for Windows is built on a different architecture, closer to Outlook on the web, and it does not use the same COM add-in model.",
+          "Microsoft's own [architecture documentation for new Outlook](https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/administration/architecture-changes-new-outlook) says several classic troubleshooting steps are no longer needed in the new app. Creating extra profiles is largely irrelevant there, and the old COM add-in crash path disappears because COM add-ins aren't supported in the same way. New Outlook has its own safe mode, launched with `olk.exe --safe`, and a recovery mode after repeated failed starts.",
+          "So before changing anything, look at the app. Is there a 'New Outlook' toggle? Are you using the traditional desktop ribbon with File > Office Account? Are you in Outlook on the web through a browser? If you follow classic Outlook instructions inside new Outlook — or the reverse — you can burn an hour proving nothing."
+        ],
+        bullets: [
+          "Classic Outlook: COM add-ins, mail profiles, PST/OST files, traditional repair path.",
+          "New Outlook: web-style architecture, different safe mode, no classic COM add-in model.",
+          "Outlook on the web: if this works while desktop Outlook crashes, that's useful evidence, not a coincidence."
+        ]
+      },
+      {
+        heading: "Capture the pattern before touching a setting",
+        paragraphs: [
+          "A crash report without a pattern is just noise. When does it happen? On startup? When opening the calendar? When sending? When clicking one particular message? Randomly after ten minutes? Does it happen for one user, one computer, or everyone in the company? Those answers decide the next step far better than a generic checklist.",
+          "One user on one computer points toward the local installation, add-ins, profile, data file, or machine. Several users crashing after the same update points toward a build problem, an add-in incompatibility, or a policy change. One message crashing Outlook suggests corrupted content, a preview/add-in interaction, or a security scanning conflict.",
+          "If webmail works, use it deliberately as a control test. Ask the user to sign into Outlook on the web and perform the same action. If the browser version survives, your mail service is probably alive and the problem is local. If webmail also fails, stop reinstalling Office — you may be looking at a mailbox, service, permission, or account-level issue instead.",
+          "For stubborn cases, Windows Event Viewer may identify the faulting module; a repeated module name is far more useful than 'Outlook is broken.'"
+        ]
+      },
+      {
+        heading: "Safe mode is a test, not a lifestyle",
+        paragraphs: [
+          "The fastest classic Outlook test is safe mode. Close Outlook, press Windows+R, type `Outlook /safe`, and press Enter. If Outlook opens and stays stable, Microsoft says the likely culprit is an add-in. That doesn't mean every add-in is evil. It means one piece of software that injected itself into Outlook may be out of date, badly written, or incompatible with your current build.",
+          "In classic Outlook, go to File > Options > Add-ins, choose COM Add-ins next to Manage, and select Go. Take a screenshot before changing anything. Then clear the check boxes, restart Outlook normally, and test. If the crashes stop, re-enable add-ins one at a time, restarting after each one. Yes, it's tedious. It's also how you find the offender instead of randomly blaming Adobe, Teams, antivirus, or whichever icon someone dislikes most.",
+          "This is not theoretical. Microsoft documented a March 2026 incident in which older classic Outlook builds crashed after interacting with a newer Teams Meeting Add-in. Microsoft's [known-issue writeup](https://support.microsoft.com/en-us/support/known-issues/classic-outlook-crashes-and-opens-in-safe-mode-starting-march-12-2026) says the fix was to update classic Outlook, with disabling the Teams Meeting Add-in as a temporary workaround. That's the hidden lesson: sometimes the user did nothing wrong, and reinstalling Windows would only waste a day.",
+          "If Outlook is stable in safe mode but crashes normally, don't just leave it in safe mode forever. Safe mode is a diagnostic room, not a new office. Fix or update the bad add-in, then return to normal operation."
+        ]
+      },
+      {
+        heading: "Update first, then repair Office the right way",
+        paragraphs: [
+          "Once you've ruled out the obvious add-in path, check updates before repairing anything. Microsoft explicitly recommends current Windows and Office updates because they replace damaged or outdated files and resolve known defects. If Outlook won't stay open long enough, open Word or another Office app and use File > Account > Update Options > Update Now. Then restart the machine properly — not sleep, not hibernate, restart.",
+          "Next comes Office repair. Microsoft's [repair instructions](https://support.microsoft.com/en-us/office/lifecycle/repair-an-office-application) offer Quick Repair and Online Repair depending on the installation. Quick Repair is faster and checks common corruption. Online Repair is more thorough, effectively reinstalling Office components, and it takes longer. In practice, I try Quick Repair when the symptoms are mild and go straight to Online Repair when Outlook crashes persistently at startup.",
+          "Here's the part owners aren't told: repairing Office is boring but relatively safe; deleting profiles and data files is where people create data-loss panic. Don't skip ahead because repair feels too simple. Microsoft's own crash-troubleshooting order is add-ins first, Office repair second, profile creation third. There's a reason for that order.",
+          "After the repair, test before reinstalling every add-in and utility. A clean Outlook that survives a morning is evidence. If you immediately restore five add-ins, you no longer know which change fixed or re-broke it."
+        ]
+      },
+      {
+        heading: "Profiles and data files: useful fixes, dangerous shortcuts",
+        paragraphs: [
+          "A classic Outlook profile is the collection of account settings, data-file connections, and configuration details Outlook uses to open your mail. Profiles can become damaged. Creating a fresh profile is a legitimate fix, but deleting the old one without understanding where the mail lives is how small businesses lose local archives. Microsoft's instructions warn that removing a profile can remove associated data files, so if you're not certain the data is stored on the server or backed up, don't remove it.",
+          "The safer route is adding a new profile rather than destroying the old one. Open Control Panel, find Mail, choose Show Profiles, add a new profile, configure the mailbox, and test Outlook with it. If the new profile is stable, you've learned something valuable. If it crashes too, the problem is probably deeper than one profile.",
+          "Then there are the data files themselves. Microsoft 365 and Exchange accounts normally cache mail in an OST file. Microsoft says an Exchange offline OST can be deleted and recreated when Outlook opens again because the authoritative mailbox lives on the server. PST files are different: they may contain the only copy of mail, contacts, or archives. Treat them accordingly.",
+          "For damaged PST files, Microsoft provides the Inbox Repair tool, SCANPST.EXE. Its [data-file repair documentation](https://support.microsoft.com/en-us/outlook/repair-outlook-data-files-pst-and-ost) recommends backing up the file first, and it warns that some items may be unrecoverable if they were already corrupted beyond repair. Run it with Outlook closed. Sometimes it needs more than one pass. This is careful plumbing work, not a magic button."
+        ],
+        bullets: [
+          "Never delete a profile until you know whether the mailbox data is server-backed or only local.",
+          "OST files for Exchange/Microsoft 365 are usually cached copies; PST files may be irreplaceable archives.",
+          "Back up before running SCANPST, and expect recovered items to appear in Lost and Found rather than their original folders."
+        ]
+      },
+      {
+        heading: "When Outlook isn't crashing — it's suffocating",
+        paragraphs: [
+          "Some 'crashes' are really long pauses that users understandably treat as failure. Outlook freezes, Windows marks it Not Responding, someone force-closes it, and the next start is worse because the data file didn't close cleanly. Microsoft's performance documentation lists large OST/PST files, many items in a single folder, add-ins, antivirus interaction, Windows Search indexing, redirected AppData, RSS feeds, and external content among the usual suspects.",
+          "The numbers are useful. Microsoft says an OST up to 5 GB generally performs well on most hardware. Between 5 and 10 GB becomes hardware-dependent. Over 10 GB, short pauses begin appearing on most machines; at 25 GB or more, those pauses become more frequent, particularly while downloading new mail. Separate guidance notes that folders with more than 100,000 items can perform badly in some views.",
+          "For Microsoft 365 mailboxes in classic Outlook, Cached Exchange Mode is normally the right default. Microsoft recommends it because a local cached copy gives fast access while synchronizing with the server. The trap is letting the cache grow without any retention or archiving strategy. Mailbox hygiene is not glamorous, but neither is a finance computer freezing every time someone opens the shared inbox.",
+          "Also check the machine. A ten-year-old hard drive, almost-full system disk, aggressive antivirus scanning, or unstable network can make Outlook look guilty when it's merely the loudest victim. If Outlook works perfectly on another computer with the same mailbox, believe that evidence."
+        ]
+      },
+      {
+        heading: "The fix order I use before anyone loses a workday",
+        paragraphs: [
+          "My practical order is simple. First, reproduce the crash and write down the exact trigger. Second, test Outlook on the web. Third, identify classic versus new Outlook. Fourth, use safe mode to test add-ins. Fifth, update Windows and Office. Sixth, repair Office. Seventh, create — not delete — a clean profile. Eighth, inspect data-file size and corruption. Ninth, test the same mailbox on another computer. Only then do I start considering operating-system repair, replacement hardware, or a mail migration issue.",
+          "Notice what isn't in the first five steps: deleting the profile, wiping Windows, replacing the computer, changing email providers, or randomly turning off security software. Those moves feel decisive because they're dramatic. Mostly they destroy evidence. Good troubleshooting is annoyingly methodical.",
+          "For businesses, documentation matters as much as the fix. Record which add-ins were present, the Office build, whether safe mode helped, what repair type ran, and whether the new profile behaved differently. If the problem returns next month — or appears on a second computer — those notes turn a mystery into a pattern.",
+          "And if the user also gets repeated sign-in prompts after the crash, don't treat that as the same symptom automatically. Credential loops have their own causes; our guide to [Outlook asking for a password repeatedly](/resources/outlook-keeps-asking-for-password) covers that path. Likewise, if Outlook is stable but messages never arrive, switch to [diagnosing missing business email](/resources/business-email-not-receiving-emails) rather than rebuilding the app."
+        ]
+      },
+      {
+        heading: "Rather not deal with Outlook crashes yourself?",
+        paragraphs: [
+          "The hidden cost of Outlook crashing isn't the crash. It's the owner restarting machines between meetings, the office manager losing half an hour every morning, the bookkeeper keeping payroll mail in a personal inbox because the company mailbox 'acts weird,' and the quiet decision everyone makes to work around the problem instead of fixing it.",
+          "That's when a one-off repair should become an IT standard. Updates should be managed. Add-ins should be approved. Antivirus exclusions should be deliberate rather than superstitious. Mailbox sizes should be watched. Local archives should be backed up or eliminated intentionally. Users should know what to report — trigger, timing, exact error, and whether webmail works — instead of 'email's broken again.'",
+          "Rather not deal with this yourself? That's exactly what [managed IT support](/services/it-management) is for. We stabilize Outlook properly, protect the data before touching profiles, manage the updates and add-ins, and fix the underlying email setup instead of giving you another temporary restart. If Outlook is crashing in your business right now, [contact us](/contact) before someone deletes the wrong file. The repair is usually easier than the recovery."
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: "Why does Outlook keep crashing on startup?",
+        answer: "Startup crashes in classic Outlook are commonly caused by conflicting COM add-ins, outdated Office or Windows builds, damaged profiles, corrupted local data files, or conflicts with other software. Test safe mode first because it quickly separates add-in problems from deeper application or profile issues."
+      },
+      {
+        question: "Does opening Outlook in safe mode delete anything?",
+        answer: "No. Safe mode starts classic Outlook without add-ins and certain customizations so you can test stability. It doesn't delete mail, contacts, profiles, or data files. The risk comes later if someone deletes profiles or PST files without understanding where the only copy of data lives."
+      },
+      {
+        question: "Should I repair Office or create a new Outlook profile first?",
+        answer: "Microsoft's crash troubleshooting order is add-ins first, then Office repair, then a new profile. Repairing Office is usually safer and less disruptive. Create a fresh profile only after that, and avoid deleting the old profile until you're certain all mail is server-backed or backed up."
+      },
+      {
+        question: "Can a large mailbox make Outlook crash?",
+        answer: "A large mailbox can absolutely make Outlook freeze or appear to crash, especially with large OST/PST files or folders containing huge item counts. Microsoft notes performance degradation as local data files grow beyond 10 GB, with more frequent pauses at 25 GB or larger. Sometimes the correct fix is archiving, retention, or better hardware — not reinstalling Office."
+      },
+      {
+        question: "Is new Outlook for Windows less likely to crash?",
+        answer: "It can be more stable in some environments because it doesn't use classic COM add-ins and has a newer architecture, but it also has different feature limitations and troubleshooting steps. The right choice depends on whether your business depends on classic Outlook features, PST workflows, or specific add-ins."
+      }
+    ],
+    bottomLine: "When Outlook keeps crashing, don't delete profiles or reinstall Windows first. Identify classic versus new Outlook, test webmail, use safe mode as evidence, update and repair Office, then approach profiles and data files carefully. The methodical path is faster — and much safer — than dramatic guessing.",
+    relatedService: {
+      label: "Get Outlook and email support",
+      href: "/services/it-management"
+    }
+  },
+
 ];
