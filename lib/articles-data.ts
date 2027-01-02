@@ -1593,4 +1593,124 @@ export const articles: Article[] = [
     }
   },
 
+  {
+    slug: "onedrive-not-syncing",
+    title: "OneDrive Not Syncing? How to Fix It Without Losing Business Files",
+    excerpt: "The safe small-business troubleshooting order for OneDrive sync problems: protect the only copy first, read the icons, check storage and file limits, then reset or relink without turning a glitch into data loss.",
+    description: "OneDrive not syncing? Learn the safe troubleshooting order for small businesses: protect files first, decode sync icons, check storage and file-name limits, test the web copy, then relink or reset OneDrive.",
+    keywords: [
+      "OneDrive not syncing",
+      "OneDrive sync problems",
+      "OneDrive not syncing Windows 11",
+      "OneDrive files missing",
+      "fix OneDrive sync",
+      "OneDrive for business troubleshooting"
+    ],
+    category: "Cloud",
+    date: "2027-01-02",
+    readTime: "10 min read",
+    image: "/images/resources/onedrive-not-syncing.jpg",
+    sections: [
+      {
+        heading: "The payroll folder that stopped being a folder",
+        paragraphs: [
+          "The worst OneDrive support calls start the same way. It is payroll morning, or tax season, or ten minutes before a proposal goes out. Someone opens the shared folder and the newest file is not there. Then somebody else says the file is definitely there. A third person opens a laptop and now there are two versions, both confidently named final. That is usually the moment somebody searches for OneDrive not syncing and starts clicking whatever looks decisive.",
+          "Don't do that. OneDrive problems are rarely fixed by the most dramatic action available, and the wrong click can turn a boring sync conflict into a genuine file-recovery job. The good news is that most business sync failures fall into a small set of causes: a paused or signed-out client, full storage, a file OneDrive refuses to sync, an online-only file being mistaken for a missing file, a network problem, or a damaged local sync connection.",
+          "This guide uses the order I trust in small offices: protect the data first, compare the cloud copy with the local copy, read what OneDrive is actually saying, and only then relink, reset, or reinstall. Microsoft's own [OneDrive sync troubleshooting guide](https://support.microsoft.com/en-us/onedrive/fix-onedrive-sync-problems) is useful, but it assumes you'll interpret the icons correctly. Real offices need a safer workflow around those steps."
+        ]
+      },
+      {
+        heading: "First rule: protect the only copy you still have",
+        paragraphs: [
+          "Before resetting anything, answer one uncomfortable question: where is the newest good copy of the file? Not where should it be. Where is it right now? Check the local OneDrive folder, then sign in to OneDrive on the web and look at the same folder there. If the web version is current, the cloud copy is your reference point. If the local version is newer and hasn't uploaded, treat that local file as precious.",
+          "Copy the important file to a neutral location outside the OneDrive folder — a desktop folder named rescue-copy is fine. I know that sounds primitive. It is also the difference between a controlled repair and a nervous afternoon. If several people are involved, freeze editing for ten minutes. Three staff members saving different versions while you troubleshoot creates more versions, not more truth.",
+          "This is also the moment to remember an awkward fact: synchronization is not the same thing as backup. OneDrive version history and recycle-bin recovery are helpful, but sync can replicate mistakes very efficiently. If the incident involves deletion, ransomware, or a folder full of corrupted files, stop troubleshooting sync and think recovery first. Our [backup and disaster recovery services](/services/backup-recovery) exist for the cases where copying forward the wrong state would make the damage worse."
+        ]
+      },
+      {
+        heading: "Is OneDrive not syncing, or is everyone looking at different places?",
+        paragraphs: [
+          "A surprising number of 'OneDrive is broken' reports are really location confusion. One person saves into Documents. Another saves into a synced SharePoint library. A third opens a shortcut to a shared folder and assumes it is the same location. Windows makes these places look similar enough that even careful staff can mix them up.",
+          "Start with the exact path. In File Explorer, click the address bar and read it. Does it say OneDrive - Company Name, SharePoint, Documents, Desktop, or a local folder somebody created years ago? Then compare timestamps in the web interface. If a file appears online but not locally, the cloud side is receiving changes and the device-side connection is suspect. If it appears locally but not online, focus on upload status, account sign-in, file restrictions, or available cloud storage.",
+          "For shared folders, confirm that everyone is opening the same object. A OneDrive shortcut, a synced SharePoint library, and a copied folder can all wear the same name while behaving very differently. This is tedious checking, yes. It also prevents the classic mistake of repairing a perfectly healthy computer while the real problem is that the newest proposal was saved into someone's personal Documents folder."
+        ]
+      },
+      {
+        heading: "Read the cloud icon before changing anything",
+        paragraphs: [
+          "OneDrive is not great at explaining itself. It compresses complicated states into tiny cloud icons, and users are expected to infer the rest. Still, those icons are evidence. Select the OneDrive cloud in the Windows notification area and read the message before randomly reinstalling. Signed out is different from paused. Processing changes is different from an error. A full account is different from a file that refuses to sync.",
+          "Microsoft's sync documentation points out that missing icons can mean OneDrive is not running, while a full Microsoft storage quota prevents new uploads and edits from syncing. Paused sync is even more mundane: someone clicked pause during a slow afternoon, forgot, and the laptop stopped sending changes. I have seen businesses contemplate replacing computers over a pause button.",
+          "If the message mentions a specific file, open it and write down the exact wording or error code. Do not rely on memory. 'Some files can't sync' is noise; the filename, path, and code are evidence. If several users have the same failure at the same time, check whether Microsoft 365 itself is degraded before spending hours touching individual machines. One outage can make five healthy computers look guilty."
+        ]
+      },
+      {
+        heading: "When OneDrive is not syncing one file instead of everything",
+        paragraphs: [
+          "A single stubborn file usually points to a rule violation or a lock, not a broken OneDrive installation. Microsoft's [SharePoint and OneDrive service limits](https://learn.microsoft.com/en-us/office365/servicedescriptions/sharepoint-online-service-description/sharepoint-online-limits) are surprisingly specific: the maximum individual file upload is 250 GB, and the entire decoded path including the file name cannot exceed 400 characters. Microsoft also recommends keeping synced libraries under roughly 300,000 files for performance reasons. Most small businesses won't hit the file-count ceiling, but design firms, engineering offices, and archival folders absolutely can hit path-length or file-type problems.",
+          "File names matter more than people expect. Characters that feel harmless in a Windows folder can be invalid or troublesome in cloud sync, especially when files arrive from older systems, Macs, scanners, or accounting exports. Deep folder nesting is another quiet killer. The file may look fine in Explorer while its full path is too long once every parent folder is counted.",
+          "For quick triage, check these before reinstalling anything:"
+        ],
+        bullets: [
+          "Is the file larger than 250 GB, or is the full folder path approaching the 400-character limit?",
+          "Does the file name contain unsupported characters, leading spaces, trailing periods, or a reserved device-style name?",
+          "Is the file open in another program, locked by another user, or part of a live database that should not be synced this way?",
+          "Is the library enormous — hundreds of thousands of items — rather than merely large in gigabytes?"
+        ]
+      },
+      {
+        heading: "Files On-Demand: the feature that looks like missing data",
+        paragraphs: [
+          "Files On-Demand is genuinely useful, and it also causes endless confusion. Microsoft says it has been enabled by default since OneDrive build 23.066. With it on, a blue cloud file is online-only: you can see the filename without downloading the contents. Open it while connected to the internet and it downloads. Right-click a folder and choose Always keep on this device and OneDrive stores a local copy for offline use.",
+          "The trap is psychological. Staff see the filename and assume the file is fully present. Then they board a plane, lose office connectivity, or hit a network outage and discover that the file cannot open. That is not the same as sync failure. It is a local availability choice — sometimes made automatically, sometimes inherited from a folder setting, often never explained to the user at all.",
+          "Storage pressure complicates the picture. If the computer drive is nearly full, OneDrive may struggle to download files you expect to use. If the cloud account is full, uploads and edits stop syncing. And if the office connection itself drops throughout the day, large files can remain forever 'processing.' When several cloud apps misbehave together, test the connection before blaming OneDrive; our guide to [business internet that keeps dropping](/resources/business-internet-keeps-dropping) covers that diagnostic path."
+        ]
+      },
+      {
+        heading: "The safe fix order when OneDrive is not syncing",
+        paragraphs: [
+          "Once the only copy is protected, use the gentlest effective repair first. Check that OneDrive is running. Resume sync if it is paused. Confirm the correct work account is signed in. Restart the computer properly. Test the same file or folder in OneDrive on the web. These steps sound too simple, but they separate account, service, device, and file problems without destroying the sync relationship.",
+          "Next, unlink and relink the account if sign-in or connection state looks corrupted. Microsoft's [unlink and re-link instructions](https://support.microsoft.com/en-us/onedrive/unlink-and-re-link-onedrive) explicitly say no data is lost by unlinking; the local folders are disconnected for a while and changes sync again after relinking. I still copy critical unsynced files first. Documentation can say 'no data loss' all day — belt-and-suspenders is cheaper than explaining a missing estimate to a customer.",
+          "If relinking fails, reset OneDrive. On Windows, Microsoft's [reset instructions](https://support.microsoft.com/en-us/onedrive/reset-onedrive) use `%localappdata%\\Microsoft\\OneDrive\\onedrive.exe /reset`, with Program Files paths as alternates when the first command is not found. Resetting disconnects sync connections and forces a full sync afterward; Microsoft says it does not delete your files. Reinstalling is the last resort, not the opening move. Then give the full sync time and verify matching files — not just a friendly-looking status icon."
+        ]
+      },
+      {
+        heading: "When the problem is bigger than one computer",
+        paragraphs: [
+          "One broken laptop is a device problem. Five people seeing conflicts every week is a system design problem. Small businesses often grow into OneDrive accidentally: personal accounts mixed with work accounts, shared folders scattered across employee libraries, no rules for naming, no decision about which files belong in SharePoint, and no ownership when sync errors appear. The tool gets blamed because the structure is invisible.",
+          "The fix is not necessarily more software. It is policy with teeth. Decide which folders live in personal OneDrive and which belong in shared SharePoint libraries. Standardize names. Keep live databases out of ordinary sync folders unless the software vendor explicitly supports that arrangement. Use Files On-Demand deliberately on small drives. Review storage before it is full. Document who may unlink or reset machines — because the office power user is not always right, merely fast.",
+          "Also watch licensing and storage as the company grows. Microsoft 365 business plans bundle services differently, and the cheapest setup can become expensive if storage, sharing, or backup assumptions are wrong. Sync reliability improves when the platform is configured intentionally instead of inherited from whoever set up the first laptop."
+        ]
+      },
+      {
+        heading: "Rather not deal with OneDrive sync problems yourself?",
+        paragraphs: [
+          "The annoying truth about OneDrive is that most fixes are easy after you know which failure you're looking at — and risky when you're guessing. Copying the wrong direction, deleting a profile-like local cache, resetting before preserving unsynced work, or treating a live database like a Word document can all turn a small fault into a business interruption.",
+          "Rather not deal with this yourself? That's reasonable. Our [managed IT support](/services/it-management) covers OneDrive and SharePoint configuration, sync troubleshooting, storage planning, user onboarding, and the unglamorous standards that prevent repeat incidents. If files are missing right now or several employees are affected, [contact us](/contact) before anyone resets another machine. The safest repair starts with evidence, not panic."
+        ]
+      }
+    ],
+    faq: [
+      {
+        question: "Will resetting OneDrive delete my files?",
+        answer: "Microsoft says resetting OneDrive does not delete files or data. It disconnects sync connections and then performs a full sync. Still, copy any important local file that has not yet uploaded before resetting. The official guarantee applies to healthy cloud-backed data, not to a file that exists only on one malfunctioning PC."
+      },
+      {
+        question: "Why is OneDrive stuck on processing changes?",
+        answer: "Processing changes can be normal during a large first sync, but it becomes suspicious when it lasts for hours with no movement. Common causes include very large numbers of files, locked files, unsupported file names or paths, unstable internet, full storage, or a damaged local sync state. Check the exact error message before resetting."
+      },
+      {
+        question: "Why can I see a OneDrive file but not open it?",
+        answer: "The file is probably online-only under Files On-Demand. You can see the filename in Explorer, but the contents download only when you open the file while connected to the internet. Right-click important files or folders and choose Always keep on this device if you need offline access."
+      },
+      {
+        question: "Should I uninstall and reinstall OneDrive first?",
+        answer: "Usually no. First protect unsynced files, verify the cloud copy, resume or sign in, restart, update, and inspect file-specific errors. Unlinking and relinking is less destructive than reinstalling, and resetting is a stronger step. Reinstall only when simpler repairs fail or the app itself is broken."
+      }
+    ],
+    bottomLine: "When OneDrive is not syncing, protect the newest copy before touching the sync client. Compare local files with OneDrive on the web, read the actual icon or error, rule out storage, file-name, path, network, and Files On-Demand confusion, then relink or reset in that order. Careful beats dramatic — especially when the only copy of a business file is sitting on one laptop.",
+    relatedService: {
+      label: "Get OneDrive and cloud support",
+      href: "/services/it-management"
+    }
+  }
 ];
